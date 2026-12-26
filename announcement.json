@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-26-v1.7.1",
+  "latestVersion": "1.7.1",
+  "latestVersionCode": 12,
+  "date": "2026-12-26",
+  "downloadUrl": "https://www.askmeai.site",
+  "apkChunks": {
+    "baseUrl": "https://www.askmeai.site/download/",
+    "count": 22,
+    "sha256": "0547983440d9b4470cb30d887e7b16691c7daa694b5de7c0f67c2c4a56ce65e4",
+    "size": 21961480
+  },
+  "title": {
+    "id": "Fitur baru AskMeAI v1.7.1 🎉",
+    "en": "New in AskMeAI v1.7.1 🎉",
+    "es": "Novedades en AskMeAI v1.7.1 🎉",
+    "pt": "Novidades no AskMeAI v1.7.1 🎉",
+    "ar": "جديد في AskMeAI v1.7.1 🎉",
+    "zh": "AskMeAI v1.7.1 新功能 🎉",
+    "hi": "AskMeAI v1.7.1 में नया 🎉",
+    "ja": "AskMeAI v1.7.1 の新機能 🎉",
+    "fr": "Nouveautés AskMeAI v1.7.1 🎉",
+    "de": "Neu in AskMeAI v1.7.1 🎉"
+  },
+  "message": {
+    "id": "Update terbaru sudah tersedia! Sekarang AskMeAI punya 10 bahasa aplikasi — ganti bahasa langsung dari menu samping riwayat. Mata uang mengikuti bahasa: bahasa Indonesia tetap Rupiah dengan QRIS, bahasa lain memakai Dollar. Pembayaran PayPal kini tampil seperti QRIS: QR code dengan nominal berkode otomatis, tinggal scan. Ada juga laporan error: buka Pengaturan, ketuk Laporkan error, isi keterangan masalahnya dan lampirkan screenshot, lalu terkirim ke tim AskMeAI. Update bisa langsung dari dalam aplikasi tanpa ke website. Saldo dan riwayat chat kamu tetap aman.",
+    "en": "The latest update is here! AskMeAI now speaks 10 app languages — switch anytime from the history side menu. Currency follows your language: Indonesian stays in Rupiah with QRIS, other languages use US dollars. PayPal payment now works like QRIS: a QR code with the coded amount filled in automatically, just scan it. There's also error reporting: open Settings, tap Report an error, describe the problem and attach a screenshot, and it goes straight to the AskMeAI team. You can update right inside the app, no website needed. Your balance and chat history stay safe.",
+    "es": "¡Ya está la última actualización! AskMeAI ahora tiene 10 idiomas — cámbialo desde el menú lateral del historial. La moneda sigue tu idioma: indonesio en rupias con QRIS, otros idiomas en dólares. El pago con PayPal ahora funciona como QRIS: un código QR con el monto codificado automáticamente, solo escanéalo. También hay reporte de errores: abre Ajustes, toca Reportar un error, describe el problema y adjunta una captura; llega directo al equipo de AskMeAI. Actualiza dentro de la app, sin ir al sitio web. Tu saldo e historial están seguros.",
+    "pt": "A atualização mais recente chegou! O AskMeAI agora tem 10 idiomas — troque pelo menu lateral do histórico. A moeda segue seu idioma: indonésio em rúpias com QRIS, outros idiomas em dólares. O pagamento PayPal agora funciona como QRIS: um QR code com o valor codificado automaticamente, é só escanear. Também há relatório de erros: abra Configurações, toque em Relatar um erro, descreva o problema e anexe uma captura de tela; vai direto para a equipe AskMeAI. Atualize dentro do app, sem site. Seu saldo e histórico continuam seguros.",
+    "ar": "وصل أحدث تحديث! أصبح AskMeAI يدعم 10 لغات — بدّل اللغة من القائمة الجانبية للسجل. العملة تتبع لغتك: الإندونيسية بالروبية عبر QRIS، وبقية اللغات بالدولار. الدفع عبر PayPal يعمل الآن مثل QRIS: رمز QR بالمبلغ المرمّز تلقائيًا، فقط امسحه. وهناك أيضًا الإبلاغ عن الأخطاء: افتح الإعدادات، اضغط الإبلاغ عن خطأ، صف المشكلة وأرفق لقطة شاشة، وسيصل مباشرة إلى فريق AskMeAI. يمكنك التحديث داخل التطبيق دون موقع. رصيدك وسجل محادثاتك بأمان.",
+    "zh": "最新更新来了！AskMeAI 现在支持 10 种应用语言，可在历史侧边菜单中随时切换。货币随语言变化：印尼语使用印尼盾 QRIS，其他语言使用美元。PayPal 付款现在像 QRIS 一样：二维码自动填好带编码的金额，扫一扫即可。还有错误报告功能：打开设置，点击报告错误，描述问题并附上截图，就会直接发送给 AskMeAI 团队。可直接在应用内更新，无需去网站。你的余额和聊天记录都很安全。",
+    "hi": "नया अपडेट आ गया है! AskMeAI अब 10 भाषाओं में है — हिस्ट्री साइड मेनू से कभी भी भाषा बदलें। मुद्रा भाषा के अनुसार बदलती है: इंडोनेशियाई में रुपिया QRIS, अन्य भाषाओं में डॉलर। PayPal भुगतान अब QRIS जैसा है: QR कोड में कोड वाला अमाउंट अपने आप भरा होता है, बस स्कैन करें। एरर रिपोर्ट भी है: सेटिंग्स खोलें, एरर रिपोर्ट करें पर टैप करें, समस्या लिखें और स्क्रीनशॉट लगाएं, यह सीधे AskMeAI टीम को जाएगा। ऐप के अंदर ही अपडेट करें, वेबसाइट की ज़रूरत नहीं। आपका बैलेंस और चैट हिस्ट्री सुरक्षित रहेगी।",
+    "ja": "最新アップデートが登場！AskMeAIは10言語に対応しました。履歴サイドメニューからいつでも切り替えられます。通貨は言語に連動します。インドネシア語はルピア（QRIS）、その他の言語はドルです。PayPal支払いはQRISのように、コード付き金額が自動入力されたQRコードをスキャンするだけ。エラー報告も追加されました。設定を開き「エラーを報告」をタップして、問題の説明とスクリーンショットを添付すると、AskMeAIチームに直接届きます。更新はアプリ内で完結し、ウェブサイトは不要です。残高とチャット履歴はそのまま安全です。",
+    "fr": "La dernière mise à jour est là ! AskMeAI parle maintenant 10 langues — changez depuis le menu latéral de l'historique. La devise suit votre langue : l'indonésien en roupies avec QRIS, les autres langues en dollars. Le paiement PayPal fonctionne comme QRIS : un QR code avec le montant codé rempli automatiquement, scannez-le simplement. Il y a aussi le signalement d'erreurs : ouvrez les Paramètres, touchez Signaler une erreur, décrivez le problème et joignez une capture d'écran, cela part directement à l'équipe AskMeAI. Mettez à jour dans l'app, sans site web. Votre solde et votre historique restent en sécurité.",
+    "de": "Das neueste Update ist da! AskMeAI spricht jetzt 10 Sprachen — wechsle jederzeit über das seitliche Verlauf-Menü. Die Währung folgt deiner Sprache: Indonesisch in Rupiah mit QRIS, andere Sprachen in Dollar. PayPal-Zahlung funktioniert jetzt wie QRIS: ein QR-Code mit automatisch ausgefülltem Codierbetrag, einfach scannen. Es gibt auch eine Fehlermeldung: Öffne die Einstellungen, tippe auf Fehler melden, beschreibe das Problem und hänge einen Screenshot an — es geht direkt ans AskMeAI-Team. Aktualisiere direkt in der App, ganz ohne Website. Dein Guthaben und Chatverlauf bleiben sicher."
+  }
+}
