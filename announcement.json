@@ -1,37 +1,37 @@
 {
-  "id": "2026-12-27-v1.8",
-  "latestVersion": "1.8",
-  "latestVersionCode": 13,
+  "id": "2026-12-27-v1.8.1",
+  "latestVersion": "1.8.1",
+  "latestVersionCode": 14,
   "date": "2026-12-27",
   "downloadUrl": "https://www.askmeai.site",
   "apkChunks": {
     "baseUrl": "https://www.askmeai.site/download/",
     "count": 22,
-    "sha256": "6571769a5580fa59f054b5ffba6ad8a2b4c503258cce83c1eda1e802b5264646",
+    "sha256": "ed2bec73ca6993ed1714bf62a7c17ae73ccb48874cbef748a330bcf136f9b5c2",
     "size": 21994396
   },
   "title": {
-    "id": "Fitur baru AskMeAI v1.8 🎉",
-    "en": "New in AskMeAI v1.8 🎉",
-    "es": "Novedades en AskMeAI v1.8 🎉",
-    "pt": "Novidades no AskMeAI v1.8 🎉",
-    "ar": "جديد في AskMeAI v1.8 🎉",
-    "zh": "AskMeAI v1.8 新功能 🎉",
-    "hi": "AskMeAI v1.8 में नया 🎉",
-    "ja": "AskMeAI v1.8 の新機能 🎉",
-    "fr": "Nouveautés AskMeAI v1.8 🎉",
-    "de": "Neu in AskMeAI v1.8 🎉"
+    "id": "Fitur baru AskMeAI v1.8.1 🎉",
+    "en": "New in AskMeAI v1.8.1 🎉",
+    "es": "Novedades en AskMeAI v1.8.1 🎉",
+    "pt": "Novidades no AskMeAI v1.8.1 🎉",
+    "ar": "جديد في AskMeAI v1.8.1 🎉",
+    "zh": "AskMeAI v1.8.1 新功能 🎉",
+    "hi": "AskMeAI v1.8.1 में नया 🎉",
+    "ja": "AskMeAI v1.8.1 の新機能 🎉",
+    "fr": "Nouveautés AskMeAI v1.8.1 🎉",
+    "de": "Neu in AskMeAI v1.8.1 🎉"
   },
   "message": {
-    "id": "Update terbaru sudah tersedia! Sekarang kamu bisa login dengan akun Google atau email dan password. Saldo token tersimpan di akunmu, jadi kalau APK di-reset atau ganti HP, tinggal login dan saldo kembali. Pengumuman kini tampil sebagai pop-up di halaman utama — tekan X untuk menghilangkannya. Update bisa langsung dari dalam aplikasi tanpa ke website. Saldo dan riwayat chat kamu tetap aman.",
-    "en": "The latest update is here! You can now sign in with your Google account or with email and password. Your token balance is saved to your account, so if the app is reset or you switch phones, just sign in and your balance comes back. Announcements now appear as a pop-up on the home screen — tap X to dismiss. You can update right inside the app, no website needed. Your balance and chat history stay safe.",
-    "es": "¡Ya está la última actualización! Ahora puedes iniciar sesión con tu cuenta de Google o con correo y contraseña. Tu saldo de tokens se guarda en tu cuenta: si la app se reinicia o cambias de teléfono, inicia sesión y tu saldo vuelve. Los anuncios ahora aparecen como ventana emergente en la pantalla principal; toca la X para cerrarla. Actualiza dentro de la app, sin ir al sitio web. Tu saldo e historial están seguros.",
-    "pt": "A atualização mais recente chegou! Agora você pode entrar com sua conta Google ou com e-mail e senha. Seu saldo de tokens fica salvo na sua conta: se o app for redefinido ou você trocar de celular, é só entrar e o saldo volta. Os anúncios agora aparecem como pop-up na tela inicial — toque no X para fechar. Atualize dentro do app, sem site. Seu saldo e histórico continuam seguros.",
-    "ar": "وصل أحدث تحديث! يمكنك الآن تسجيل الدخول بحساب Google أو بالبريد الإلكتروني وكلمة المرور. رصيد التوكنات محفوظ في حسابك، فإذا أُعيد ضبط التطبيق أو غيّرت هاتفك، سجّل الدخول وسيعود رصيدك. الإعلانات تظهر الآن كنافذة منبثقة في الشاشة الرئيسية — اضغط X لإغلاقها. يمكنك التحديث داخل التطبيق دون موقع. رصيدك وسجل محادثاتك بأمان.",
-    "zh": "最新更新来了！现在你可以用 Google 账号或邮箱和密码登录。你的代币余额保存在账号中，即使应用被重置或换手机，登录后余额就会恢复。公告现在会以弹窗形式显示在主页，点击 X 即可关闭。可直接在应用内更新，无需去网站。你的余额和聊天记录都很安全。",
-    "hi": "नया अपडेट आ गया है! अब आप अपने Google अकाउंट या ईमेल और पासवर्ड से लॉगिन कर सकते हैं। आपका टोकन बैलेंस आपके अकाउंट में सेव रहता है, इसलिए ऐप रीसेट हो या फोन बदलें, बस लॉगिन करें और बैलेंस वापस आ जाएगा। घोषणाएं अब होम स्क्रीन पर पॉप-अप के रूप में दिखती हैं — बंद करने के लिए X दबाएं। ऐप के अंदर ही अपडेट करें, वेबसाइट की ज़रूरत नहीं। आपका बैलेंस और चैट हिस्ट्री सुरक्षित रहेगी।",
-    "ja": "最新アップデートが登場！Googleアカウント、またはメールアドレスとパスワードでログインできるようになりました。トークン残高はアカウントに保存されるので、アプリをリセットしたり機種変更しても、ログインすれば残高が戻ります。お知らせはホーム画面にポップアップ表示されます。×をタップすると閉じられます。更新はアプリ内で完結し、ウェブサイトは不要です。残高とチャット履歴はそのまま安全です。",
-    "fr": "La dernière mise à jour est là ! Vous pouvez maintenant vous connecter avec votre compte Google ou avec un e-mail et un mot de passe. Votre solde de jetons est enregistré sur votre compte : si l'app est réinitialisée ou si vous changez de téléphone, connectez-vous et votre solde revient. Les annonces s'affichent désormais en fenêtre pop-up sur l'écran d'accueil — touchez le X pour la fermer. Mettez à jour dans l'app, sans site web. Votre solde et votre historique restent en sécurité.",
-    "de": "Das neueste Update ist da! Du kannst dich jetzt mit deinem Google-Konto oder mit E-Mail und Passwort anmelden. Dein Token-Guthaben wird in deinem Konto gespeichert: Wird die App zurückgesetzt oder wechselst du das Handy, melde dich einfach an und dein Guthaben ist wieder da. Ankündigungen erscheinen jetzt als Pop-up auf dem Startbildschirm — tippe auf das X, um es zu schließen. Aktualisiere direkt in der App, ganz ohne Website. Dein Guthaben und Chatverlauf bleiben sicher."
+    "id": "Update terbaru sudah tersedia! Sekarang wajib login sebelum masuk chat — pakai akun Google atau email dan password. Saldo token tersimpan di akunmu, jadi kalau APK di-reset atau ganti HP, tinggal login dan saldo kembali. Yang sudah login tidak perlu login ulang setiap membuka aplikasi. Update bisa langsung dari dalam aplikasi tanpa ke website. Saldo dan riwayat chat kamu tetap aman.",
+    "en": "The latest update is here! Signing in is now required before entering chat — use your Google account or email and password. Your token balance is saved to your account, so if the app is reset or you switch phones, just sign in and your balance comes back. If you are already signed in, you do not need to sign in again every time you open the app. You can update right inside the app, no website needed. Your balance and chat history stay safe.",
+    "es": "¡Ya está la última actualización! Ahora es obligatorio iniciar sesión antes de entrar al chat, con tu cuenta de Google o con correo y contraseña. Tu saldo de tokens se guarda en tu cuenta: si la app se reinicia o cambias de teléfono, inicia sesión y tu saldo vuelve. Si ya iniciaste sesión, no tendrás que hacerlo de nuevo cada vez que abras la app. Actualiza dentro de la app, sin ir al sitio web. Tu saldo e historial están seguros.",
+    "pt": "A atualização mais recente chegou! Agora é obrigatório entrar antes de acessar o chat, com sua conta Google ou com e-mail e senha. Seu saldo de tokens fica salvo na sua conta: se o app for redefinido ou você trocar de celular, é só entrar e o saldo volta. Quem já entrou não precisa entrar de novo toda vez que abrir o app. Atualize dentro do app, sem site. Seu saldo e histórico continuam seguros.",
+    "ar": "وصل أحدث تحديث! أصبح تسجيل الدخول إلزاميًا الآن قبل الدخول إلى المحادثة، بحساب Google أو بالبريد الإلكتروني وكلمة المرور. رصيد التوكنات محفوظ في حسابك، فإذا أُعيد ضبط التطبيق أو غيّرت هاتفك، سجّل الدخول وسيعود رصيدك. من سجّل الدخول بالفعل لا يحتاج إلى تسجيل الدخول مجددًا في كل مرة يفتح فيها التطبيق. يمكنك التحديث داخل التطبيق دون موقع. رصيدك وسجل محادثاتك بأمان.",
+    "zh": "最新更新来了！现在进入聊天前必须先登录，可使用 Google 账号或邮箱和密码。你的代币余额保存在账号中，即使应用被重置或换手机，登录后余额就会恢复。已经登录的用户每次打开应用时无需重新登录。可直接在应用内更新，无需去网站。你的余额和聊天记录都很安全。",
+    "hi": "नया अपडेट आ गया है! अब चैट में जाने से पहले लॉगिन करना ज़रूरी है — अपने Google अकाउंट या ईमेल और पासवर्ड से लॉगिन करें। आपका टोकन बैलेंस आपके अकाउंट में सेव रहता है, इसलिए ऐप रीसेट हो या फोन बदलें, बस लॉगिन करें और बैलेंस वापस आ जाएगा। जो पहले से लॉगिन हैं, उन्हें हर बार ऐप खोलने पर फिर से लॉगिन नहीं करना पड़ेगा। ऐप के अंदर ही अपडेट करें, वेबसाइट की ज़रूरत नहीं। आपका बैलेंस और चैट हिस्ट्री सुरक्षित रहेगी।",
+    "ja": "最新アップデートが登場！チャットに入る前にログインが必須になりました。Googleアカウント、またはメールアドレスとパスワードでログインしてください。トークン残高はアカウントに保存されるので、アプリをリセットしたり機種変更しても、ログインすれば残高が戻ります。すでにログインしている場合、アプリを開くたびに再ログインする必要はありません。更新はアプリ内で完結し、ウェブサイトは不要です。残高とチャット履歴はそのまま安全です。",
+    "fr": "La dernière mise à jour est là ! La connexion est désormais obligatoire avant d'entrer dans le chat, avec votre compte Google ou un e-mail et un mot de passe. Votre solde de jetons est enregistré sur votre compte : si l'app est réinitialisée ou si vous changez de téléphone, connectez-vous et votre solde revient. Si vous êtes déjà connecté, inutile de vous reconnecter à chaque ouverture de l'app. Mettez à jour dans l'app, sans site web. Votre solde et votre historique restent en sécurité.",
+    "de": "Das neueste Update ist da! Vor dem Betreten des Chats ist jetzt eine Anmeldung erforderlich — mit deinem Google-Konto oder mit E-Mail und Passwort. Dein Token-Guthaben wird in deinem Konto gespeichert: Wird die App zurückgesetzt oder wechselst du das Handy, melde dich einfach an und dein Guthaben ist wieder da. Wer bereits angemeldet ist, muss sich nicht bei jedem Öffnen der App erneut anmelden. Aktualisiere direkt in der App, ganz ohne Website. Dein Guthaben und Chatverlauf bleiben sicher."
   }
 }
