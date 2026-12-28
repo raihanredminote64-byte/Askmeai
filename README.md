@@ -4,14 +4,14 @@ Website resmi AskMeAI (statis, satu file `index.html`) dengan tombol download AP
 
 ## APK yang dihosting
 
-- Versi: **1.6.1**
-- File: `AskMeAI-v1.6.1.apk`, 21.780.740 byte
-- SHA-256: `1dd4d681306d99d33edacd252cd87358f1d789b2f04a4e30b0b3d4dbf90d0b15`
+- Versi: **1.8.3**
+- File: `AskMeAI-v1.8.3.apk`, 21.961.480 byte
+- SHA-256: `62a53d75668bd55ca15c84f16325c38f1d4e9fdf812eb37bf40d6b8c86814dae`
 
-APK disimpan sebagai 22 potongan base64 teks di folder `download/` (`part-00.txt` … `part-21.txt`, masing-masing 1.000.000 byte biner sebelum base64). Tombol download di website mengambil semua potongan, menggabungkannya di browser, memverifikasi SHA-256, lalu menyimpan file APK utuh.
+APK disimpan sebagai 22 potongan base64 teks di folder `download/` (`part-00.txt` … `part-21.txt`). Tombol download di website mengambil semua potongan, menggabungkannya di browser, memverifikasi ukuran + SHA-256 (gagal tertutup bila WebCrypto tidak tersedia), lalu menyimpan file APK utuh. `announcement.json` harus selalu memuat versi, ukuran, dan SHA-256 yang sama persis.
 
 ## Update APK ke versi baru
 
-1. Pecah APK baru menjadi potongan 1.000.000 byte, encode base64, simpan sebagai `download/part-XX.txt` (hapus potongan lama bila jumlahnya berkurang).
-2. Perbarui di `index.html`: label versi, `PARTS`, `EXPECTED_SIZE`, `EXPECTED_SHA256`, dan SHA-256 di footer.
-3. Push ulang, lalu verifikasi dengan mengunduh semua potongan dari URL live dan mencocokkan SHA-256 hasil rakitan dengan APK asli.
+1. Pecah APK baru menjadi potongan biner, encode base64, simpan sebagai `download/part-XX.txt` (hapus potongan lama bila jumlahnya berkurang).
+2. Perbarui di `index.html`: label versi, `PARTS`, `EXPECTED_SIZE`, `EXPECTED_SHA256`, dan SHA-256 di footer. Perbarui juga `announcement.json` dan README ini agar tidak ada SHA basi yang ikut terpublikasi.
+3. Push ulang, lalu verifikasi dengan mengunduh semua potongan dari URL live dan mencocokkan SHA-256 hasil rakitan dengan APK asli, serta cek header keamanan live.
