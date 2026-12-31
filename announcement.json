@@ -1,14 +1,14 @@
 {
   "id": "2026-12-29-v1.8.6",
   "latestVersion": "1.8.6",
-  "latestVersionCode": 19,
+  "latestVersionCode": 21,
   "date": "2026-12-29",
   "downloadUrl": "https://www.askmeai.site",
   "apkChunks": {
     "baseUrl": "https://www.askmeai.site/download/",
     "count": 22,
-    "sha256": "503a3d9a5a58dca0c9d8c9a9b582140d7b0a29acfa274c9ef7bd38f3271ca337",
-    "size": 22043396
+    "sha256": "2c5d7de188086c96a533bba6425f447763939f542460e97709cb52b0e60b3ac7",
+    "size": 21994248
   },
   "title": {
     "id": "AskMeAI v1.8.6 🎉",
@@ -23,15 +23,15 @@
     "de": "AskMeAI v1.8.6 🎉"
   },
   "message": {
-    "id": "Update terbaru sudah tersedia! Satu nomor identitas untuk semua, referral berhadiah 5.000 token saat user undangan top up pertama kali, dan misi video AskMeAI di media sosial: 200 token per link baru dan 10.000 token per 1.000 view. Ada juga editor office, workflow lengkap, dan skill dari GitHub. Saldo dan riwayat chat kamu tetap aman.",
-    "en": "A new update is here! One identity number for everything, referral rewards of 5,000 tokens when your invited user tops up for the first time, and the AskMeAI social video mission: 200 tokens per new link and 10,000 tokens per 1,000 views. Plus an office editor, full workflows, and GitHub skills. Your balance and chat history stay safe.",
-    "es": "¡Nueva actualización! Un solo número de identidad para todo, recompensa de referido de 5.000 tokens cuando tu invitado recargue por primera vez, y la misión de video de AskMeAI en redes sociales: 200 tokens por enlace nuevo y 10.000 tokens por cada 1.000 vistas. Además, editor de oficina, flujos de trabajo completos y habilidades de GitHub. Tu saldo e historial están seguros.",
-    "pt": "Nova atualização! Um único número de identidade para tudo, recompensa de indicação de 5.000 tokens quando seu convidado recarregar pela primeira vez, e a missão de vídeo do AskMeAI nas redes sociais: 200 tokens por link novo e 10.000 tokens a cada 1.000 visualizações. Além disso, editor de escritório, fluxos de trabalho completos e habilidades do GitHub. Seu saldo e histórico estão seguros.",
-    "ar": "تحديث جديد! رقم هوية واحد لكل شيء، ومكافأة إحالة 5.000 رمز عندما يشحن المستخدم المدعو لأول مرة، ومهمة فيديو AskMeAI على وسائل التواصل: 200 رمز لكل رابط جديد و10.000 رمز لكل 1.000 مشاهدة. بالإضافة إلى محرر مكتبي وسير عمل كامل ومهارات GitHub. رصيدك وسجل محادثاتك آمنان.",
-    "zh": "新版本已发布！一个身份编号通用，邀请用户首次充值时可得 5,000 代币推荐奖励，还有 AskMeAI 社交视频任务：每个新链接 200 代币，每 1,000 次观看 10,000 代币。另有办公编辑器、完整工作流和 GitHub 技能。您的余额和聊天记录安全无虞。",
-    "hi": "नया अपडेट आ गया है! सबके लिए एक ही पहचान नंबर, आमंत्रित उपयोगकर्ता के पहले टॉप-अप पर 5,000 टोकन रेफ़रल इनाम, और AskMeAI सोशल वीडियो मिशन: हर नए लिंक पर 200 टोकन और हर 1,000 व्यू पर 10,000 टोकन। साथ में ऑफिस एडिटर, पूरे वर्कफ़्लो और GitHub स्किल। आपका बैलेंस और चैट इतिहास सुरक्षित है।",
-    "ja": "新しいアップデートです！すべてに使える1つのID番号、招待したユーザーが初めてチャージすると5,000トークンの紹介特典、AskMeAIのSNS動画ミッション（新しいリンクごとに200トークン、1,000回再生ごとに10,000トークン）。オフィスエディタ、完全なワークフロー、GitHubスキルも追加。残高とチャット履歴は安全です。",
-    "fr": "Nouvelle mise à jour ! Un seul numéro d'identité pour tout, une récompense de parrainage de 5 000 jetons quand votre invité recharge pour la première fois, et la mission vidéo AskMeAI sur les réseaux sociaux : 200 jetons par nouveau lien et 10 000 jetons par 1 000 vues. Plus un éditeur de bureau, des flux de travail complets et des compétences GitHub. Votre solde et votre historique restent en sécurité.",
-    "de": "Neues Update! Eine Identitätsnummer für alles, 5.000 Token Empfehlungsbonus, wenn dein eingeladener Nutzer zum ersten Mal auflädt, und die AskMeAI-Videomission in sozialen Medien: 200 Token pro neuem Link und 10.000 Token pro 1.000 Aufrufen. Dazu Office-Editor, komplette Workflows und GitHub-Skills. Guthaben und Chatverlauf bleiben sicher."
+    "id": "Update terbaru sudah tersedia! Satu nomor identitas untuk semua, referral berhadiah 5.000 token saat user undangan top up pertama kali, dan misi video AskMeAI di media sosial: 200 token per link baru dan 10.000 token per 1.000 view. Saldo dan riwayat chat kamu tetap aman.",
+    "en": "A new update is here! One identity number for everything, referral rewards of 5,000 tokens when your invited user tops up for the first time, and the AskMeAI social video mission: 200 tokens per new link and 10,000 tokens per 1,000 views. Your balance and chat history stay safe.",
+    "es": "¡Nueva actualización! Un solo número de identidad para todo, recompensa de referido de 5.000 tokens cuando tu invitado recargue por primera vez, y la misión de video de AskMeAI en redes sociales: 200 tokens por enlace nuevo y 10.000 tokens por cada 1.000 vistas. Tu saldo e historial están seguros.",
+    "pt": "Nova atualização! Um único número de identidade para tudo, recompensa de indicação de 5.000 tokens quando seu convidado recarregar pela primeira vez, e a missão de vídeo do AskMeAI nas redes sociais: 200 tokens por link novo e 10.000 tokens a cada 1.000 visualizações. Seu saldo e histórico estão seguros.",
+    "ar": "تحديث جديد! رقم هوية واحد لكل شيء، ومكافأة إحالة 5.000 رمز عندما يشحن المستخدم المدعو لأول مرة، ومهمة فيديو AskMeAI على وسائل التواصل: 200 رمز لكل رابط جديد و10.000 رمز لكل 1.000 مشاهدة. رصيدك وسجل محادثاتك آمنان.",
+    "zh": "新更新来了！一个身份号码用于一切，受邀用户首次充值时你可获得 5,000 代币推荐奖励，还有 AskMeAI 社交视频任务：每个新链接 200 代币，每 1,000 次观看 10,000 代币。你的余额和聊天记录安全无虞。",
+    "hi": "नया अपडेट आ गया है! सबके लिए एक पहचान नंबर, आमंत्रित उपयोगकर्ता के पहली बार टॉप-अप करने पर 5,000 टोकन रेफ़रल इनाम, और AskMeAI सोशल वीडियो मिशन: हर नए लिंक पर 200 टोकन और हर 1,000 व्यू पर 10,000 टोकन। आपका बैलेंस और चैट इतिहास सुरक्षित है।",
+    "ja": "新しいアップデートです！すべてに使える1つのID番号、招待したユーザーが初めてチャージすると5,000トークンの紹介報酬、AskMeAIのSNS動画ミッション：新しいリンクごとに200トークン、1,000回再生ごとに10,000トークン。残高とチャット履歴は安全です。",
+    "fr": "Nouvelle mise à jour ! Un seul numéro d'identité pour tout, une récompense de parrainage de 5 000 jetons quand votre invité recharge pour la première fois, et la mission vidéo AskMeAI sur les réseaux sociaux : 200 jetons par nouveau lien et 10 000 jetons par 1 000 vues. Votre solde et votre historique restent en sécurité.",
+    "de": "Neues Update! Eine Identitätsnummer für alles, 5.000 Token Empfehlungsbonus, wenn dein eingeladener Nutzer zum ersten Mal auflädt, und die AskMeAI-Videomission in sozialen Medien: 200 Token pro neuem Link und 10.000 Token pro 1.000 Aufrufen. Guthaben und Chatverlauf bleiben sicher."
   }
 }
