@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin AskMeAI</title>
+<style>
+body{background:#0e1022;color:#eef;font-family:system-ui,sans-serif;margin:0;padding:16px}
+.card{background:#171a33;border:1px solid #2c3060;border-radius:14px;padding:16px;margin:12px 0}
+input,select,textarea{background:#0e1022;color:#eef;border:1px solid #3a3f7a;border-radius:8px;padding:9px;margin:4px}
+button{background:linear-gradient(90deg,#7c3aed,#0d9488);color:#fff;border:0;border-radius:9px;padding:10px 14px;margin:4px;cursor:pointer}
+button.danger{background:#b91c1c}pre{white-space:pre-wrap;word-break:break-word;font-size:12px;max-height:420px;overflow:auto}
+label{display:inline-block;min-width:210px}.hide{display:none}h2{margin:4px 0}
+</style></head><body>
+<h1>Dasbor Admin AskMeAI</h1>
+<div id="login" class="card"><h2>Login Admin</h2>
+<input id="email" type="email" placeholder="Email admin" autocomplete="username">
+<input id="pass" type="password" placeholder="Kata sandi" autocomplete="current-password">
+<button onclick="login()">Masuk</button><div id="loginmsg"></div>
+<p>Hanya email yang ada di allowlist admin. Tidak ada pendaftaran publik.</p></div>
+<div id="app" class="hide">
+<div class="card"><span id="who"></span> <button onclick="logout()">Keluar</button>
+<button onclick="run('summary')">Ringkasan Sistem</button>
+<button onclick="run('audit_log')">Audit Log</button>
+<button onclick="run('anomalies')">Cek Kejanggalan</button></div>
+
+<div class="card"><h2>Grafik, Live, Risiko, Peringatan</h2>
+<select id="period"><option value="day">Per hari</option><option value="week">Per minggu</option><option value="month">Per bulan</option></select>
+<button onclick="chart()">Grafik Pengguna/Token/Top-up</button>
+<button onclick="run('live_activity')">Live Activity</button>
+<button onclick="run('risk_users')">User Janggal + Skor Risiko</button>
+<button onclick="run('alerts')">Peringatan Otomatis</button>
+<button onclick="run('system_test')">Tes Sistem Satu Klik</button>
+<button onclick="exportCsv()">Export CSV Hasil Terakhir</button>
+<canvas id="chartcv" width="900" height="260" style="max-width:100%"></canvas></div>
+<div class="card"><h2>Broadcast Terjadwal &amp; Kode Promo</h2>
+<input id="stitle" placeholder="Judul broadcast"><input id="smsg" placeholder="Pesan" size="40">
+<select id="starget"><option value="all">Semua</option><option value="country">Negara</option><option value="user">User</option></select>
+<input id="svalue" placeholder="Negara/user"><input id="swhen" type="datetime-local">
+<button onclick="run('schedule_announcement',{target_type:v('starget'),target_value:v('svalue'),title:v('stitle'),message:v('smsg'),send_at:new Date(v('swhen')).toISOString()})">Jadwalkan</button>
+<button onclick="run('scheduled_list')">List Terjadwal</button><br>
+<input id="pcode" placeholder="Kode promo"><input id="ptokens" type="number" placeholder="Token">
+<input id="pmax" type="number" placeholder="Batas pakai"><input id="pexp" type="datetime-local">
+<button onclick="run('promo_create',{code:v('pcode'),tokens:+v('ptokens'),max_uses:+v('pmax')||1,expires_at:v('pexp')?new Date(v('pexp')).toISOString():null})">Buat Promo</button>
+<button onclick="run('promo_list')">List Promo</button>
+<button class="danger" onclick="confirmRun('Nonaktifkan promo?','promo_deactivate',{code:v('pcode')})">Nonaktifkan Promo</button></div>
+<div class="card"><h2>Peta Pengguna per Negara</h2>
+<button onclick="countryMap()">Tampilkan Peta Negara</button><div id="cmap"></div></div>
+<div class="card"><h2>Pengguna</h2>
+<select id="ucountry" onchange="page=0;users()"><option value="">Semua negara</option></select>
+<input id="usearch" placeholder="Cari nomor identitas / negara" oninput="clearTimeout(window._st);window._st=setTimeout(()=>{page=0;users()},350)">
+<select id="ustatus" onchange="page=0;users()"><option value="">Semua status</option><option value="active">Aktif 7 hari</option><option value="blocked">Diblokir</option><option value="not_blocked">Tidak diblokir</option></select>
+<button onclick="users()">List User</button>
+<button onclick="if(page>0){page--;users()}">‹ Prev</button><span id="pageinfo"></span>
+<button onclick="page++;users()">Next ›</button>
+<button onclick="run('list_by_country',{country:v('ucountry')||null})">Per Negara</button><br>
+<input id="unum" placeholder="ID-ASK-XXXX-XXXX-XXXX" size="26">
+<input id="uamt" type="number" placeholder="Jumlah token (+/-)">
+<button onclick="run('add_tokens',{user_number:v('unum'),amount:+v('uamt'),note:'dasbor admin'})">Tambah/Kurangi Token</button>
+<button class="danger" onclick="confirmRun('Blokir user ini?','set_blocked',{user_number:v('unum'),blocked:true,reason:'dasbor admin'})">Blokir</button>
+<button onclick="run('set_blocked',{user_number:v('unum'),blocked:false})">Buka Blokir</button><br>
+<input id="bamt" type="number" placeholder="Token massal">
+<select id="bfilter"><option value="">Semua</option><option>active_24h</option><option>active_7d</option><option>inactive_7d</option><option>blocked</option><option>not_blocked</option><option>balance_zero</option><option>balance_positive</option></select>
+<button class="danger" onclick="confirmRun('Token massal ke filter/negara ini?','bulk_add_tokens',{amount:+v('bamt'),country:v('ucountry')||null,filter:v('bfilter')||null,note:'dasbor admin',batch_id:Date.now()+''})">Token Massal</button>
+<button class="danger" onclick="confirmRun('Blokir massal?','bulk_set_blocked',{blocked:true,country:v('ucountry')||null,filter:v('bfilter')||null,reason:'dasbor admin'})">Blokir Massal</button></div>
+
+<div class="card"><h2>Kontrol APK / Sistem (Remote Config)</h2><div id="cfg"></div>
+<button onclick="loadCfg()">Muat Config</button>
+<button class="danger" onclick="saveCfg()">Simpan Semua Config</button>
+<p>Perubahan tercatat di audit log. Maintenance &amp; update paksa langsung berlaku di APK yang membaca config.</p></div>
+
+<div class="card"><h2>Pengumuman</h2>
+<select id="atarget"><option value="all">Semua</option><option value="country">Negara</option><option value="user">User</option></select>
+<input id="avalue" placeholder="Negara / nomor user">
+<input id="atitle" placeholder="Judul"><br><textarea id="amsg" rows="3" cols="60" placeholder="Pesan"></textarea><br>
+<button onclick="run('send_announcement',{target_type:v('atarget'),target_value:v('avalue'),title:v('atitle'),message:v('amsg')})">Kirim</button>
+<button onclick="run('list_announcements')">List Pengumuman</button></div>
+
+<div class="card"><h2>Misi, Referral, Anggaran</h2>
+<button onclick="run('mission_list',{status:'needs_review',limit:50})">Klaim Perlu Review</button>
+<button onclick="run('mission_list',{limit:50})">Semua Klaim</button>
+<button onclick="run('referral_list',{limit:50})">Referral</button>
+<button onclick="run('mission_budget')">Anggaran Reward</button><br>
+<input id="claim" type="number" placeholder="ID klaim">
+<input id="views" type="number" placeholder="Views terverifikasi">
+<button onclick="run('mission_approve',{claim_id:+v('claim'),verified_views:+v('views')})">Approve Misi</button>
+<button class="danger" onclick="confirmRun('Tolak klaim ini?','mission_reject',{claim_id:+v('claim'),note:'dasbor admin'})">Tolak</button><br>
+<input id="bdaily" type="number" placeholder="Cap harian"><input id="bmonth" type="number" placeholder="Cap bulanan"><input id="buser" type="number" placeholder="Cap user/hari">
+<button class="danger" onclick="confirmRun('Ubah anggaran reward?','mission_set_budget',{daily_cap:+v('bdaily'),monthly_cap:+v('bmonth'),per_user_daily_cap:+v('buser')})">Ubah Anggaran</button></div>
+
+<div class="card"><h2>API Key Provider</h2>
+<p>Key dimasukkan di sini saja, dikirim HTTPS ke server, disimpan terenkripsi (Vault), tidak pernah tampil lagi. Status hanya tersamar (4 digit terakhir).</p>
+<button onclick="run('key_status')">Status API Key</button><br>
+<input id="klabel" placeholder="Label key" value="provider">
+<input id="kkey" type="password" placeholder="API key baru" autocomplete="off" size="42">
+<button onclick="keyAction('test')">Tes Koneksi</button>
+<button class="danger" onclick="keyAction('store')">Simpan / Ganti Key</button>
+<button class="danger" onclick="keyAction('deactivate')">Nonaktifkan Key</button></div>
+<div class="card"><h2>Laporan &amp; Sistem</h2>
+<button onclick="run('error_reports',{limit:30})">Laporan Error</button>
+<select id="rtype"><option>all</option><option>error</option><option>ai</option><option>token</option></select>
+<button onclick="run('report',{type:v('rtype'),limit:100})">Laporan</button>
+<button onclick="run('report_summary',{})">Ringkasan Laporan</button>
+<button onclick="run('get_blocked_countries')">Negara Diblokir</button><br>
+<input id="bcodes" placeholder="Kode negara pisah koma, kosong=buka semua" size="40">
+<button class="danger" onclick="confirmRun('Ubah blokir negara?','set_blocked_countries',{codes:v('bcodes')?v('bcodes').split(',').map(s=>s.trim().toUpperCase()):[]})">Simpan Blokir Negara</button><br>
+<input id="repo" placeholder="owner/repo skill GitHub" size="30">
+<button class="danger" onclick="confirmRun('Blokir repo skill ini?','block_skill_repo',{repo:v('repo'),blocked:true,note:'dasbor admin'})">Blokir Repo</button>
+<button onclick="run('block_skill_repo',{repo:v('repo'),blocked:false})">Buka Repo</button></div>
+</div>
+<div class="card"><h2>Hasil</h2><pre id="out">-</pre></div>
+<script>
+const SB="https://ojkpkzxctvthrnimziem.supabase.co";
+const ANON="sb_publishable_I3z0mIaGGSqXae9CFNyq2g_9rC3RXZX";
+const v=id=>document.getElementById(id).value.trim();
+const out=o=>window._last=o;document.getElementById('out').textContent=typeof o==='string'?o:JSON.stringify(o,null,2);
+let sess=JSON.parse(localStorage.getItem('askmeai_admin_sess')||'null');
+async function login(){
+ const r=await fetch(SB+'/auth/v1/token?grant_type=password',{method:'POST',
+  headers:{apikey:ANON,'Content-Type':'application/json'},
+  body:JSON.stringify({email:v('email'),password:document.getElementById('pass').value})});
+ const d=await r.json();
+ if(!r.ok){document.getElementById('loginmsg').textContent='Login gagal.';return;}
+ sess=d;localStorage.setItem('askmeai_admin_sess',JSON.stringify(d));show();
+}
+async function refresh(){
+ if(!sess?.refresh_token)return false;
+ const r=await fetch(SB+'/auth/v1/token?grant_type=refresh_token',{method:'POST',
+  headers:{apikey:ANON,'Content-Type':'application/json'},
+  body:JSON.stringify({refresh_token:sess.refresh_token})});
+ if(!r.ok)return false;sess=await r.json();
+ localStorage.setItem('askmeai_admin_sess',JSON.stringify(sess));return true;
+}
+function logout(){sess=null;localStorage.removeItem('askmeai_admin_sess');location.reload();}
+async function rpc(action,params={}){
+ let r=await fetch(SB+'/rest/v1/rpc/admin_web',{method:'POST',
+  headers:{apikey:ANON,Authorization:'Bearer '+sess.access_token,'Content-Type':'application/json'},
+  body:JSON.stringify({p_action:action,p_params:params})});
+ if(r.status===401&&await refresh())return rpc(action,params);
+ const d=await r.json().catch(()=>({}));
+ if(!r.ok)throw new Error(d.message||('HTTP '+r.status));
+ return d;
+}
+async function run(action,params={}){try{out(await rpc(action,params));}catch(e){out('Gagal: '+e.message);}}
+function confirmRun(msg,action,params){if(confirm(msg))run(action,params);}
+let page=0;const PAGE=50;
+async function loadCountries(){
+ try{const d=await rpc('list_by_country',{});
+  const sel=document.getElementById('ucountry');
+  sel.innerHTML='<option value="">Semua negara</option>'+d.map(c=>{
+   const code=c.country_code||c.country||c.last_country||'';
+   const n=c.users??c.user_count??c.total_users??'';
+   return code?`<option value="${code}">${code} (${n} user)</option>`:''}).join('');
+ }catch(e){}
+}
+async function users(){
+ try{const d=await rpc('search_users',{limit:PAGE,offset:page*PAGE,
+   country:v('ucountry')||null,search:v('usearch')||null,
+   status:v('ustatus')||null});
+  const total=d.users?.[0]?.total_count??d.total??0;
+  document.getElementById('pageinfo').textContent=
+   ' Halaman '+(page+1)+' • total '+total+' user ';
+  out(d.users||d);}catch(e){out('Gagal: '+e.message);}
+}
+const CFG=[['maintenance','bool','Mode maintenance'],['maintenance_message','text','Pesan maintenance'],
+['free_tokens','num','Token gratis awal'],['referral_reward','num','Reward referral'],
+['mission_link_reward','num','Reward misi per link'],['mission_view_reward','num','Reward per 1000 view'],
+['mission_daily_limit','num','Batas klaim misi/hari'],['min_version_code','num','Versi minimum (code)'],
+['force_update','bool','Update paksa'],['default_language','text','Bahasa default'],
+['feature_mission','bool','Fitur misi'],['feature_referral','bool','Fitur referral'],
+['feature_qris','bool','Top-up QRIS'],['feature_paypal','bool','Top-up PayPal'],
+['announcement','text','Pengumuman config'],['packages_idr','json','Paket Rupiah (JSON)'],
+['packages_usd','json','Paket USD (JSON)'],['maintenance_start','text','Maintenance mulai (ISO)'],['maintenance_end','text','Maintenance selesai (ISO)'],['latest_version_code','num','Versi APK terbaru (code)'],['release_notes','text','Catatan rilis'],['packages_by_country','json','Harga/promo per negara (JSON)']];
+async function loadCfg(){
+ try{const c=await rpc('config_get');
+  document.getElementById('cfg').innerHTML=CFG.map(([k,t,label])=>{
+   const val=c[k]??'';
+   if(t==='bool')return `<div><label>${label}</label><select id="cfg_${k}"><option value="true" ${val?'selected':''}>Aktif</option><option value="false" ${!val?'selected':''}>Nonaktif</option></select></div>`;
+   const s=t==='json'?JSON.stringify(val):val;
+   return `<div><label>${label}</label><input id="cfg_${k}" size="52" value="${String(s).replace(/"/g,'&quot;')}"></div>`;
+  }).join('');out(c);}catch(e){out('Gagal: '+e.message);}
+}
+async function saveCfg(){
+ if(!confirm('Simpan config APK? Berlaku untuk semua pengguna.'))return;
+ try{for(const [k,t] of CFG){let raw=v('cfg_'+k);let val;
+   if(t==='bool')val=raw==='true';else if(t==='num')val=+raw;
+   else if(t==='json')val=JSON.parse(raw);else val=raw;
+   await rpc('config_set',{key:k,value:val});}
+  out('Config tersimpan.');loadCfg();}catch(e){out('Gagal: '+e.message);}
+}
+async function keyAction(action){
+ if(action!=='test'&&!confirm('Lanjutkan aksi API key ini?'))return;
+ try{const r=await fetch(SB+'/functions/v1/askmeai-admin-keys',{method:'POST',
+  headers:{apikey:ANON,Authorization:'Bearer '+sess.access_token,'Content-Type':'application/json'},
+  body:JSON.stringify({action,label:v('klabel'),key:document.getElementById('kkey').value})});
+  const d=await r.json().catch(()=>({}));
+  document.getElementById('kkey').value='';
+  out(r.ok?d:('Gagal: '+(d.error?.message||r.status)));
+  if(action==='store')run('key_status');
+ }catch(e){out('Gagal: '+e.message);}
+}
+async function chart(){
+ try{const d=await rpc('chart',{period:v('period')});out(d);
+  const c=document.getElementById('chartcv'),x=c.getContext('2d');
+  x.clearRect(0,0,c.width,c.height);const max=Math.max(1,...d.map(r=>+r.tokens_used));
+  d.slice(-30).forEach((r,i)=>{const bh=220*(+r.tokens_used)/max;
+   x.fillStyle='#7c3aed';x.fillRect(10+i*29,240-bh,20,bh);
+   x.fillStyle='#eef';x.font='9px sans-serif';
+   x.fillText(String(r.bucket).slice(5,10),8+i*29,255);});
+ }catch(e){out('Gagal: '+e.message);}
+}
+async function countryMap(){
+ try{const d=await rpc('list_by_country',{});out(d);
+  const max=Math.max(1,...d.map(r=>+r.users));
+  document.getElementById('cmap').innerHTML=d.map(r=>
+   `<div>${r.country_code} (${r.users}) <span style="display:inline-block;height:12px;background:#0d9488;width:${Math.round(300*r.users/max)}px"></span></div>`).join('');
+ }catch(e){out('Gagal: '+e.message);}
+}
+function exportCsv(){
+ const d=Array.isArray(window._last)?window._last:[window._last];
+ if(!d.length||typeof d[0]!=='object'){out('Tidak ada data tabel untuk CSV.');return;}
+ const keys=[...new Set(d.flatMap(r=>Object.keys(r||{})))];
+ const csv=[keys.join(',')].concat(d.map(r=>keys.map(k=>
+  '"'+String(r?.[k]??'').replace(/"/g,'""')+'"').join(','))).join('\n');
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));
+ a.download='askmeai-admin-export.csv';a.click();
+}
+async function show(){
+ if(!sess)return;
+ try{const me=await rpc('whoami');
+  document.getElementById('login').classList.add('hide');
+  document.getElementById('app').classList.remove('hide');
+  document.getElementById('who').textContent='Admin: '+me.email;
+  run('summary');loadCfg();loadCountries();users();
+ }catch(e){document.getElementById('loginmsg').textContent='Akun ini bukan admin.';}
+}
+show();
+</script></body></html>
