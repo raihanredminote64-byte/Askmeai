@@ -1,14 +1,14 @@
 {
-  "id": "2027-01-01-v1.8.6-reward-security",
+  "id": "2027-01-02-v1.8.6-admin-dashboard",
   "latestVersion": "1.8.6",
-  "latestVersionCode": 22,
-  "date": "2027-01-01",
+  "latestVersionCode": 23,
+  "date": "2027-01-02",
   "downloadUrl": "https://www.askmeai.site",
   "apkChunks": {
     "baseUrl": "https://www.askmeai.site/download/",
     "count": 22,
-    "sha256": "7c2df7f805af6d47d6c64e42a1e1db15d44356d6fb46f1a4d216b1e2bfe19cdd",
-    "size": 22010632
+    "sha256": "e42a98eacc9f9bce9443a9cea804b0761435c975e3cae21ee16ab8788f8d03d3",
+    "size": 22027016
   },
   "title": {
     "id": "AskMeAI v1.8.6 🎉",
@@ -23,15 +23,15 @@
     "de": "AskMeAI v1.8.6 🎉"
   },
   "message": {
-    "id": "Update keamanan reward misi video sudah tersedia! Satu URL hanya bisa diklaim sekali, video wajib terbukti membahas AskMeAI, views divalidasi server, reward dibatasi anggaran, views tidak wajar terdeteksi, dan riwayat klaim beserta status pemeriksaan tampil di tab Token. Saldo dan riwayat chat kamu tetap aman.",
-    "en": "Mission video reward security update is here! Each URL can be claimed only once, videos must be proven to feature AskMeAI, views are validated by the server, rewards are budget-capped, abnormal views are detected, and claim history with check status appears in the Token tab. Your balance and chat history stay safe.",
-    "es": "¡Actualización de seguridad de recompensas de la misión de video! Cada URL solo puede reclamarse una vez, el video debe demostrar que trata de AskMeAI, las vistas se validan en el servidor, las recompensas tienen un límite de presupuesto, se detectan vistas anormales y el historial de reclamos con su estado aparece en la pestaña Token. Tu saldo e historial están seguros.",
-    "pt": "Atualização de segurança das recompensas da missão de vídeo! Cada URL só pode ser reivindicada uma vez, o vídeo precisa comprovar que fala do AskMeAI, as visualizações são validadas pelo servidor, as recompensas têm limite de orçamento, visualizações anormais são detectadas e o histórico de reivindicações com status aparece na aba Token. Seu saldo e histórico estão seguros.",
-    "ar": "تحديث أمان مكافآت مهمة الفيديو! يمكن المطالبة بكل رابط مرة واحدة فقط، ويجب إثبات أن الفيديو يتناول AskMeAI، ويتحقق الخادم من المشاهدات، والمكافآت محدودة بميزانية، وتُكتشف المشاهدات غير الطبيعية، ويظهر سجل المطالبات وحالة الفحص في تبويب الرموز. رصيدك وسجل محادثاتك آمنان.",
-    "zh": "视频任务奖励安全更新来了！每个链接只能领取一次，视频必须证明与 AskMeAI 有关，观看量由服务器验证，奖励有预算上限，异常观看量会被检测，领取记录和检查状态会显示在代币标签页。你的余额和聊天记录安全无虞。",
-    "hi": "वीडियो मिशन रिवॉर्ड सुरक्षा अपडेट आ गया है! हर URL केवल एक बार क्लेम हो सकता है, वीडियो का AskMeAI से जुड़ा होना साबित होना चाहिए, व्यू सर्वर से सत्यापित होते हैं, रिवॉर्ड बजट सीमा में हैं, असामान्य व्यू पकड़े जाते हैं, और क्लेम इतिहास व जांच स्थिति Token टैब में दिखती है। आपका बैलेंस और चैट इतिहास सुरक्षित है।",
-    "ja": "動画ミッション報酬のセキュリティ更新です！URLは1回だけ請求でき、動画がAskMeAIについてである証明が必要で、再生数はサーバーで検証され、報酬には予算上限があり、不自然な再生数は検出され、請求履歴と確認状況がTokenタブに表示されます。残高とチャット履歴は安全です。",
-    "fr": "Mise à jour de sécurité des récompenses de la mission vidéo ! Chaque URL ne peut être réclamée qu’une fois, la vidéo doit prouver qu’elle parle d’AskMeAI, les vues sont validées par le serveur, les récompenses sont plafonnées par un budget, les vues anormales sont détectées, et l’historique des demandes avec leur statut apparaît dans l’onglet Token. Votre solde et votre historique restent en sécurité.",
-    "de": "Sicherheitsupdate für Videomissions-Belohnungen! Jede URL kann nur einmal eingelöst werden, das Video muss nachweislich AskMeAI behandeln, Aufrufe werden vom Server geprüft, Belohnungen sind budgetbegrenzt, auffällige Aufrufe werden erkannt, und Verlauf sowie Prüfstatus erscheinen im Token-Tab. Guthaben und Chatverlauf bleiben sicher."
+    "id": "Update AskMeAI v1.8.6 tersedia! Dasbor admin dan kontrol sistem baru, kode promo, serta kontrol pengguna dan fitur langsung dari website. Saldo dan riwayat chat kamu tetap aman.",
+    "en": "AskMeAI v1.8.6 update is here! New admin dashboard and system controls, promo codes, and user and feature control right from the website. Your balance and chat history stay safe.",
+    "es": "¡Actualización de AskMeAI v1.8.6! Nuevo panel de administración y control del sistema, códigos promocionales y control de usuarios y funciones desde la web. Tu saldo e historial están seguros.",
+    "pt": "Atualização do AskMeAI v1.8.6! Novo painel de administração e controle do sistema, códigos promocionais e controle de usuários e recursos pelo site. Seu saldo e histórico estão seguros.",
+    "ar": "تحديث AskMeAI v1.8.6 متاح! لوحة تحكم جديدة للمسؤول والتحكم في النظام، وأكواد ترويجية، والتحكم في المستخدمين والميزات من الموقع. رصيدك وسجل محادثاتك آمنان.",
+    "zh": "AskMeAI v1.8.6 更新已发布！全新管理员仪表盘和系统控制、优惠码，以及直接在网站上管理用户和功能。您的余额和聊天记录安全无虞。",
+    "hi": "AskMeAI v1.8.6 अपडेट उपलब्ध है! नया एडमिन डैशबोर्ड और सिस्टम नियंत्रण, प्रोमो कोड, और वेबसाइट से उपयोगकर्ता व फीचर नियंत्रण। आपका बैलेंस और चैट इतिहास सुरक्षित है।",
+    "ja": "AskMeAI v1.8.6 アップデートが公開されました！新しい管理ダッシュボードとシステム制御、プロモコード、ウェブサイトからのユーザーと機能の管理。残高とチャット履歴は安全です。",
+    "fr": "Mise à jour AskMeAI v1.8.6 disponible ! Nouveau tableau de bord admin et contrôle du système, codes promo, et gestion des utilisateurs et fonctions depuis le site. Votre solde et historique restent en sécurité.",
+    "de": "AskMeAI v1.8.6 Update ist da! Neues Admin-Dashboard und Systemsteuerung, Promo-Codes sowie Nutzer- und Funktionssteuerung direkt über die Website. Guthaben und Chatverlauf bleiben sicher."
   }
 }
