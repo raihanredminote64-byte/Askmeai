@@ -112,15 +112,18 @@ label{display:inline-block;min-width:210px}.hide{display:none}h2{margin:4px 0}
 const SB="https://ojkpkzxctvthrnimziem.supabase.co";
 const ANON="sb_publishable_I3z0mIaGGSqXae9CFNyq2g_9rC3RXZX";
 const v=id=>document.getElementById(id).value.trim();
-const out=o=>window._last=o;document.getElementById('out').textContent=typeof o==='string'?o:JSON.stringify(o,null,2);
+const out=o=>{window._last=o;document.getElementById('out').textContent=typeof o==='string'?o:JSON.stringify(o,null,2);};
 let sess=JSON.parse(localStorage.getItem('askmeai_admin_sess')||'null');
 async function login(){
- const r=await fetch(SB+'/auth/v1/token?grant_type=password',{method:'POST',
-  headers:{apikey:ANON,'Content-Type':'application/json'},
-  body:JSON.stringify({email:v('email'),password:document.getElementById('pass').value})});
- const d=await r.json();
- if(!r.ok){document.getElementById('loginmsg').textContent='Login gagal.';return;}
- sess=d;localStorage.setItem('askmeai_admin_sess',JSON.stringify(d));show();
+ const msg=document.getElementById('loginmsg');
+ try{
+  const r=await fetch(SB+'/auth/v1/token?grant_type=password',{method:'POST',
+   headers:{apikey:ANON,'Content-Type':'application/json'},
+   body:JSON.stringify({email:v('email'),password:document.getElementById('pass').value})});
+  const d=await r.json().catch(()=>({}));
+  if(!r.ok){msg.textContent='Login gagal: '+(d.error_description||d.msg||d.message||d.error||('HTTP '+r.status));return;}
+  sess=d;localStorage.setItem('askmeai_admin_sess',JSON.stringify(d));show();
+ }catch(e){msg.textContent='Login gagal: tidak bisa terhubung ke server ('+e.message+'). Periksa koneksi lalu coba lagi.';}
 }
 async function refresh(){
  if(!sess?.refresh_token)return false;
